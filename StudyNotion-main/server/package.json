@@ -10,7 +10,7 @@
 	"keywords": [
 		"Ruraledu-backend"
 	],
-	"author": "Saikat Mukherjee",
+	"author": "Divyesh Singh Chauhan",
 	"license": "ISC",
 	"dependencies": {
 		"bcrypt": "^6.0.0",
